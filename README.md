@@ -1,3 +1,6 @@
+#Live link: https://aesthetic-pudding-0d6a7c.netlify.app/#
+
+
 1) What is the difference between var, let, and const?
 > 'var' is the kind of loose and unpredictable.
 > 'let' is flexible, usefull for things thats changes.
@@ -28,3 +31,4 @@ const { name, age } = person;
 > Template literals let us write strings using backticks and drop in variables with ${}
 
 Ex: 'Hello, ${name}!'
+
